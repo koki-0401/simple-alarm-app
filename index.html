@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alarm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="clock" id="clock">00:00:00</div>
+
+    <div class="alarm-section">
+      <h2>アラーム設定</h2>
+      <input type="time" id="alarmTime" />
+      <button id="setBtn">セット</button>
+    </div>
+
+    <div class="alarm-list" id="alarmList"></div>
+
+    <div class="modal hidden" id="modal">
+      <div class="modal-inner">
+        <div class="bell">🔔</div>
+        <p id="modalTime"></p>
+        <button id="stopBtn">止める</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
